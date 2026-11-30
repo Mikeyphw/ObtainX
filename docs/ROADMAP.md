@@ -804,3 +804,20 @@ PR #34 source integrity passed; Flutter failed because the 200% viewport test de
 - A05: preserve all 139 original audit rows and their historical verdicts, inventory current tracked-reference hashes, require independent per-promise review before acceptance. Reference hashes alone do not establish implementation or acceptance.
 
 The campaign records private source-bound receipts; pending or unsupported physical/provider/signing gates are never promoted to PASS. See `docs/FINAL_ACCEPTANCE_CAMPAIGN.md` for the actual review scope and limits.
+
+## FINAL-ACCEPTANCE-02 — Resumable candidate-bound acceptance sessions
+
+- S01: private durable evidence journal, exact source/candidate binding, idempotent imports, exclusive locking and interrupted staging recovery.
+- S02: consented read-only installed-candidate APK byte verification and pinned provider observations, retaining manual production-app fixture requirements.
+- S03: guided device/provider/audit inventories, partial matrix imports using existing validators, historical supersession with preserved evidence and pending-review dashboard.
+- S04: regression tests for source/candidate drift, evidence identity, rollback, concurrent ownership, exact retry, private storage and bounded ADB transfer. No device mutation, hosted acceptance claim, signing or publication authority.
+
+See `docs/FINAL_ACCEPTANCE_SESSION.md`. This tooling does not establish physical or live-provider acceptance; existing release gates remain mandatory.
+
+### FINAL-ACCEPTANCE-02-HF01 — Termux atomic evidence publication
+
+Preserve all S01–S04 requirements. Android Python may omit `os.link`; use kernel atomic no-replace rename when supported and legacy hard-link fallback otherwise. Refuse if neither primitive is supported. Keep collision, symlink, concurrent publisher and interrupted-import safety. Native device-side validation selects acceptance-session, campaign and R12 release contract tests; comprehensive Python regression remains hosted and independently qualified. No acceptance promotion.
+
+### FINAL-ACCEPTANCE-02-HF02 — Permission-aware portable fallback qualification
+
+Owner HF01 transaction `20261130T025217Z-72c4bf12132c`: 27/28 tests passed, legacy fallback fixture failed with Android `EACCES` from synthetic libc.linkat, rollback succeeded. Preserve production no-replace publication byte-for-byte. Exercise fallback dispatch with an injected optional primitive, actual hard-link publication when the host exposes and permits it, deterministic permission-denial and missing-primitive refusal, cleanup and the real kernel no-replace collision/race/symlink tests. No false success for denied operations; no synthetic Android hard-link wrapper. Keep 28 selected native tests and comprehensive hosted gates.

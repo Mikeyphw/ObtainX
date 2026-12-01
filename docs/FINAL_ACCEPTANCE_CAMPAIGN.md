@@ -21,3 +21,5 @@ The historical inventory preserves historical findings without promotion. R05-P0
 No local Gradle, signing, release dispatch, install or publication occurs in these actions. Use the protected R12 workflow only under independent explicit authorization; no credential values should appear in receipts or logs.
 
 Optional detailed review inputs: `review --provider-matrix FILE --provider-evidence-dir DIR` checks exact coverage of every registered factory, candidate APK binding, distinct machine-evidence files for discovery, metadata, digest binding, authentication and rate-limit refusal or reviewed non-applicability. PASS-shaped records are labeled ready for independent review only. `audit --review-file FILE --evidence-dir DIR` checks all historical IDs, source/tree, historical audit digest, current reference hashes, reviewer, timestamp and distinct evidence files. Neither command grants release authorization. Unavailable provider capabilities remain explicit rather than presumed accepted.
+
+Successor: `docs/FINAL_ACCEPTANCE_SESSION.md` describes the resumable host evidence session. The historical Ordenator route is not required for the successor.
